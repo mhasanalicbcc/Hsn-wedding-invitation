@@ -286,9 +286,6 @@ body{background:radial-gradient(ellipse at 50% 40%,#7a2140 0%,#4a1424 48%,#2a0a1
   .deck .btn.accept.done{animation:none;background:rgba(74,14,32,.85);color:#f3dc9a;box-shadow:none;cursor:default;pointer-events:none}
   @keyframes cpulse{50%{box-shadow:0 6px 18px rgba(0,0,0,.45),0 0 0 9px rgba(217,178,90,.08)}}
 
-  /* ===== nav arrows raised clear of the hosting badge ===== */
-  :root{--bot:calc(env(safe-area-inset-bottom,0px) + 128px)}
-  .nav{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 70px)}
   /* ===== Urdu greeting ===== */
   .salam{font-family:var(--arabic);color:var(--gold2);font-size:1.12rem;line-height:1.25;margin:0 0 .1rem}
   /* ===== venue names golden, Open in Maps white ===== */
@@ -306,7 +303,7 @@ body{background:radial-gradient(ellipse at 50% 40%,#7a2140 0%,#4a1424 48%,#2a0a1
   .aft{margin:-.25rem 0 0;font-family:var(--serif);font-style:italic;font-size:1.12rem;line-height:1.15;color:#f6ebd8}
   .deck .slide .time.big+.aft+.venue{margin-top:.3rem}
   .deck .time.big{color:#f3dc9a}
-  /* tighter gaps (spacing only, no size changes) on shorter phone screens */
+  /* tighter gaps (spacing only) on shorter phone screens */
   @media(max-height:700px){
     .deck .slide{padding-top:clamp(2rem,5vh,3rem)}
     .deck .sw{margin-top:.5rem}
